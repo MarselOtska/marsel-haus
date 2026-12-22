@@ -1,8 +1,10 @@
-# Volta Haus
+# Marsel Haus
+
+[Explore the live showroom](https://marselotska.github.io/marsel-haus/)
 
 A standalone, interactive electric car showroom. Open [index.html](index.html) in a recent Chrome browser with an internet connection. No build or installation is required.
 
-![Roofless Volta Haus showroom with five selectable bays and live lighting controls](showroom.png)
+![Roofless Marsel Haus showroom with five selectable bays and live lighting controls](showroom.png)
 
 Choose a numbered bay or its matching photo in the bottom navigation to walk there, or switch between 3D view, Walk and Plan. Use W/S, the arrow keys or the wheel to travel. Drag or use A/D to look around. Open Scene controls to change the lights, doors or car cover. Select a dot to inspect a car or option and add it to your spec. Escape dismisses open panels and returns to the model.
 
